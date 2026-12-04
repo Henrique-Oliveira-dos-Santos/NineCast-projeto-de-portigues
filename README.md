@@ -1,51 +1,33 @@
-# 🎬 NineCast — Projeto de Português
+# NineCast — Projeto de Português
 
-> Um site criado com o objetivo de apresentar conteúdos de forma simples, criativa e interativa para um trabalho escolar de Português.
+Site desenvolvido como atividade escolar de Língua Portuguesa para apresentar conteúdos em formato digital.
 
-🔗 **Acesse o projeto online:**  
-👉 https://ninecast.netlify.app/
+**Demonstração:** https://ninecast.netlify.app/
 
-📂 **Repositório no GitHub:**  
-👉 https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues
+## Sobre o projeto
 
----
+O NineCast transforma o conteúdo do trabalho escolar em uma experiência de navegação pela web, com apresentação de informações em uma interface própria.
 
-## 📌 Sobre o projeto
+## Funcionalidades documentadas
 
-O **NineCast** é um site desenvolvido como atividade escolar, com foco em apresentar conteúdos de forma digital, substituindo métodos tradicionais por uma experiência mais moderna.
+- Exibição de conteúdo textual.
+- Interface estilizada com CSS.
+- Layout simples para acesso em diferentes dispositivos.
+- Publicação da demonstração pelo Netlify.
 
-O projeto foi construído utilizando tecnologias básicas da web, com o objetivo de demonstrar organização, criatividade e domínio inicial de desenvolvimento front-end.
+## Tecnologias e ferramentas
 
----
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+- Netlify (hospedagem da demonstração)
 
-## 🚀 Funcionalidades
+## Objetivo educacional
 
-- 📄 Exibição de conteúdo textual  
-- 🎨 Interface estilizada com CSS  
-- 🌐 Hospedagem online (Netlify)  
-- 📱 Layout simples e acessível  
-- ⚡ Carregamento rápido (site leve)
+Projeto criado para praticar desenvolvimento front-end, organização de conteúdo e publicação de um site.
 
----
+## Acesso
 
-## 🛠️ Tecnologias utilizadas
-
-- HTML5  
-- CSS3  
-- JavaScript (básico)  
-- Git & GitHub  
-- Netlify (deploy)
-- back-end
-
----
-
-## 📚 Objetivo educacional
-
-Este projeto foi desenvolvido com o propósito de:
-
-- Praticar desenvolvimento web  
-- Apresentar um trabalho de forma criativa  
-- Aprender a publicar sites na internet  
-- Utilizar ferramentas como GitHub e Netlify  
-
----
+- [Abrir demonstração](https://ninecast.netlify.app/)
+- [Ver código-fonte](https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues)
