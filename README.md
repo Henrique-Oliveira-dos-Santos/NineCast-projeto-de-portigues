@@ -1,63 +1,78 @@
-# Mídia Lourdes Ramalho — NineCast
+# NineCast — Mídia Lourdes Ramalho
 
-Aplicação web de publicação de conteúdos multimídia organizada em três áreas: **NineCast**, **Lourdes360** e **Eventos**.
+Projeto web demonstrativo de uma plataforma de publicações multimídia, desenvolvido para explorar interfaces web e integração com Firebase e Cloud Firestore.
+
+<sub><strong>Estado:</strong> projeto de portfólio/estudo. Não está atualmente em utilização como serviço ativo.</sub>
 
 ## Visão geral
 
-A página principal carrega publicações armazenadas no Cloud Firestore e as apresenta em cartões com texto, imagens e vídeos do YouTube.
+A aplicação organiza conteúdos em três áreas: **NineCast**, **Lourdes360** e **Eventos**. A página principal consulta publicações no Cloud Firestore e apresenta cartões com informações e recursos multimídia.
 
-## Funcionalidades identificadas no código
+## Funcionalidades presentes no código
 
-- Carregamento de publicações da coleção `posts` do Firestore.
-- Separação das publicações pelas categorias NineCast, Lourdes360 e Eventos.
-- Exibição de título, descrição, autor e data.
-- Carrossel de imagens e incorporação de vídeos do YouTube.
-- Ação para registrar curtidas e comentários no Firestore.
+- Leitura de publicações da coleção `posts` do Cloud Firestore.
+- Separação de conteúdo por categoria.
+- Apresentação de título, descrição, autor e data.
+- Exibição de imagens e incorporação de vídeos do YouTube.
+- Registro de interações de curtida e comentários no Firestore.
 - Ação para copiar o título de uma publicação.
 - Interface administrativa para cadastrar e excluir publicações.
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript com módulos ES
-- Firebase Web SDK 12.11.0
-- Cloud Firestore
-- YouTube Embed
+- **HTML5:** estrutura das páginas.
+- **CSS3:** estilos e apresentação responsiva.
+- **JavaScript ES Modules:** lógica da aplicação.
+- **Firebase Web SDK 12.11.0:** integração com os serviços Firebase.
+- **Cloud Firestore:** armazenamento e consulta de publicações.
+- **YouTube Embed:** exibição de vídeos incorporados.
 
 ## Estrutura principal
 
-| Arquivo | Finalidade |
+| Caminho | Responsabilidade |
 |---|---|
-| `index.html` | Página pública e seções de conteúdo |
-| `style.css` | Estilos e regras responsivas |
-| `script.js` | Leitura e renderização das publicações |
-| `mn89hrols55.html` | Interface administrativa |
-| `admin.css` | Estilos do painel administrativo |
-| `admin.js` | Cadastro, listagem e exclusão de publicações |
+| `index.html` | Página principal e áreas de conteúdo |
+| `style.css` | Estilos da interface |
+| `script.js` | Consulta e renderização de publicações e interações |
+| `mn89hrols55.html` | Página da interface administrativa |
+| `admin.css` | Estilos da interface administrativa |
+| `admin.js` | Operações de cadastro e exclusão no Firestore |
 | `Img/logo.png` | Imagem de identidade visual |
 
 ## Como executar
 
-A aplicação depende de um projeto Firebase configurado e de acesso ao Firestore. Abra a página por um servidor HTTP estático ou por uma hospedagem compatível com módulos JavaScript. A abertura direta via `file://` pode impedir o carregamento dos módulos.
+A versão presente no repositório foi construída para ser servida por HTTP, com suporte a módulos JavaScript.
 
-A configuração cliente do Firebase fica no código do navegador. Uma chave de API Firebase usada na configuração web não equivale, por si só, a uma senha de servidor; a proteção dos dados depende principalmente das regras do Firestore e das restrições do projeto.
+1. Clone ou baixe o repositório.
+2. Configure um projeto Firebase próprio para testes.
+3. Ajuste a configuração cliente do Firebase no código para o projeto de teste.
+4. Sirva os arquivos por um servidor HTTP estático.
+5. Configure as regras do Firestore antes de permitir qualquer operação de escrita.
 
-## Segurança — atenção antes de usar em produção
+Abrir diretamente por `file://` pode impedir o carregamento dos módulos JavaScript.
 
-O código do painel administrativo contém operações de criação e exclusão de documentos, mas não implementa uma etapa de autenticação no próprio JavaScript examinado. O acesso efetivo às operações depende das regras configuradas no Firebase, que não estão neste repositório e não puderam ser verificadas nesta auditoria.
+## Estado e limites conhecidos
 
-Antes de utilizar com dados reais, confirme no Firebase Console que:
-- leitura pública está limitada ao que deve ser exibido;
-- criação, alteração e exclusão exigem autenticação;
-- somente usuários autorizados podem administrar publicações;
-- as regras não permitem escrita irrestrita;
-- as restrições da chave de API estão adequadas aos serviços utilizados.
+Este repositório documenta o código de uma versão demonstrativa. O projeto não está atualmente em operação como serviço e não deve ser apresentado como uma plataforma ativa ou pronta para produção.
 
-Os campos de publicações são inseridos na página por meio de HTML dinâmico. Não permita que conteúdo não confiável seja gravado no Firestore sem validação e tratamento apropriado.
+A configuração cliente do Firebase está no código do navegador. Esse tipo de configuração identifica o projeto Firebase, mas não substitui a proteção dos dados. As regras do Firestore e as permissões administrativas precisam ser verificadas separadamente antes de qualquer reutilização.
 
-## Demonstração
+Na versão de código revisada, a interface administrativa chama operações de criação e exclusão do Firestore, mas não contém uma etapa de autenticação própria no JavaScript analisado. A autorização efetiva depende das regras configuradas no Firebase, que não são armazenadas neste repositório e não foram verificadas nesta revisão.
 
-O endereço de demonstração anteriormente indicado não foi confirmado nesta verificação. Use o repositório como referência até que a URL publicada seja validada.
+Além disso, os campos das publicações são inseridos na página por meio de HTML dinâmico. Antes de reutilizar a aplicação com conteúdo fornecido por terceiros, implemente validação e tratamento seguro dos dados para evitar injeção de HTML.
 
-- [Código-fonte no GitHub](https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues)
+## O que uma próxima versão exigiria
+
+- Autenticação real para a área administrativa.
+- Regras do Firestore restritivas e testadas.
+- Validação e sanitização dos dados recebidos.
+- Revisão dos fluxos de erro e estados vazios.
+- Testes com um projeto Firebase isolado.
+
+## Repositório
+
+[**Consultar o código-fonte no GitHub**](https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues)
+
+---
+
+Projeto demonstrativo desenvolvido por Henrique Oliveira dos Santos.
